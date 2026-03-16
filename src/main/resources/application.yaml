@@ -1,0 +1,22 @@
+spring:
+  datasource:
+    url: jdbc:mariadb://localhost:3306/searchpoc
+    username: searchuser
+    password: searchpass
+    driver-class-name: org.mariadb.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+    database-platform: org.hibernate.dialect.MariaDBDialect
+    globally_quoted_identifiers: true
+
+server:
+  port: 8080
+
+logging:
+  level:
+    com.searchengine: DEBUG
